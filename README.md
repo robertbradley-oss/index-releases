@@ -36,11 +36,11 @@ Here’s an example from Index 2.2.2. We assigned a test app called Studio to th
 
 ## Themes
 
-Choose **Signature**, **Pro**, **Daylight** or **Constellation** in Settings. These captures are from Index 2.2.1.
+Choose **Signature**, **Pro**, **Daylight** or **Constellation** in Settings. These captures show Index 2.2.1 with a configured wheel and the original app icons.
 
-![The same wheel shown in the four Index themes](https://raw.githubusercontent.com/robertbradley-oss/index-releases/main/assets/themes/theme-gallery.png)
+![The same wheel shown in the four Index themes](./assets/themes/theme-gallery.png)
 
-[Signature](https://github.com/robertbradley-oss/index-releases/blob/main/assets/themes/signature.png) · [Pro](https://github.com/robertbradley-oss/index-releases/blob/main/assets/themes/pro.png) · [Daylight](https://github.com/robertbradley-oss/index-releases/blob/main/assets/themes/daylight.png) · [Constellation](https://github.com/robertbradley-oss/index-releases/blob/main/assets/themes/constellation.png)
+[Signature](./assets/themes/signature.png) · [Pro](./assets/themes/pro.png) · [Daylight](./assets/themes/daylight.png) · [Constellation](./assets/themes/constellation.png)
 
 ## Updates
 
